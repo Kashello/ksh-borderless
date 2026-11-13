@@ -1,4 +1,4 @@
-KSH Borderless 1.5.0 – instrukcja
+KSH Borderless 1.6.0 – instrukcja
 =================================
 
 KSH Borderless ustawia gry w oknie bez ramki i paska tytułu, w wybranym
@@ -51,6 +51,18 @@ USTAWIENIA GRY
 • Nad paskiem zadań Windows – gra przykrywa pasek, gdy jest aktywna.
 • Trzymaj myszkę w oknie gry – Alt+Tab zwalnia myszkę,
               powrót do gry znowu ją blokuje.
+• Zaciemnij resztę monitora – gdy gra jest aktywna, czarne tło zakrywa
+              pulpit po bokach gry. Znika po Alt+Tab i wraca po powrocie
+              do gry. Domyślnie wyłączone.
+              „Nie zasłaniaj okien” – programy, których okna mają zostać
+              widoczne na czarnym tle (np. czat obok gry). Wybierz je
+              z listy „+ Z otwartych okien” albo wpisz nazwy plików .exe.
+• Drugi rozmiar – rozmiar, na który przełączasz grę skrótem
+              (patrz „Skróty klawiszowe”): „Cały monitor” albo własny.
+              Przydaje się, gdy raz grasz pod stream, a raz na całym
+              ekranie. Po ponownym uruchomieniu gry wraca rozmiar główny.
+
+Te same opcje w „Domyślne ustawienia” są punktem startu dla nowych profili.
 
 
 WŁĄCZANIE I WYŁĄCZANIE PROFILU
@@ -69,9 +81,13 @@ ustawi się z powrotem.
 
 SKRÓTY KLAWISZOWE
 -----------------
-  Ctrl+Alt+F9 – ustaw aktywne okno bez ramki / przywróć je
-  Ctrl+Alt+M  – włącz / wyłącz blokadę myszy
-  Ctrl+Alt+P  – dodaj aktywną grę do profili
+  Ctrl+Alt+F9  – ustaw aktywne okno bez ramki / przywróć je
+  Ctrl+Alt+F10 – przełącz aktywną grę: rozmiar główny / drugi rozmiar
+  Ctrl+Alt+F11 – włącz / wyłącz blokadę myszy
+  Ctrl+Alt+F12 – dodaj aktywną grę do profili
+
+Jeśli masz program od wcześniejszej wersji, Twoje dotychczasowe skróty
+zostają. Nowe ustawisz jednym kliknięciem: „Przywróć domyślne skróty”.
 
 Skróty zmienisz w panelu: „Skróty klawiszowe” → „Zmień”.
 
