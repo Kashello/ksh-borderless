@@ -1,4 +1,4 @@
-KSH Borderless 1.6.2 – instrukcja
+KSH Borderless 1.6.3 – instrukcja
 =================================
 
 KSH Borderless ustawia gry w oknie bez ramki i paska tytułu, w wybranym
