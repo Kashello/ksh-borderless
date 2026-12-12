@@ -1,4 +1,4 @@
-KSH Borderless 1.6.0 – instrukcja
+KSH Borderless 1.6.1 – instrukcja
 =================================
 
 KSH Borderless ustawia gry w oknie bez ramki i paska tytułu, w wybranym
@@ -20,7 +20,8 @@ INSTALACJA
 
 Ikonka przy zegarze:
   • lewy klik  – panel ustawień
-  • prawy klik – menu: włączanie / wyłączanie profili gier, blokada myszy,
+  • prawy klik – menu: dodawanie gry z otwartych okien,
+                 włączanie / wyłączanie profili gier, blokada myszy,
                  wstrzymanie, przywrócenie okien, uruchamianie z Windows,
                  sprawdzanie aktualizacji, pomoc, Zamknij
 
@@ -32,6 +33,8 @@ DODANIE GRY
 2. Uruchom grę, a w panelu kliknij „+ Z okien” i wybierz ją z listy.
    (Gry, której nie masz teraz włączonej, dodasz przyciskiem „+ Pusty” –
    wpisujesz wtedy nazwę jej pliku .exe.)
+   Szybciej: prawy klik na ikonce przy zegarze → „Dodaj grę z otwartych
+   okien” i kliknij grę na liście.
 3. Ustaw profil gry (opis niżej) i kliknij „Zapisz i zastosuj”.
 
 Od teraz gra ustawia się sama przy każdym uruchomieniu.
