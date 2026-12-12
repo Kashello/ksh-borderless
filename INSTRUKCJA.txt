@@ -1,4 +1,4 @@
-KSH Borderless 1.6.1 – instrukcja
+KSH Borderless 1.6.2 – instrukcja
 =================================
 
 KSH Borderless ustawia gry w oknie bez ramki i paska tytułu, w wybranym
@@ -61,11 +61,12 @@ USTAWIENIA GRY
               widoczne na czarnym tle (np. czat obok gry). Wybierz je
               z listy „+ Z otwartych okien” albo wpisz nazwy plików .exe.
 • Drugi rozmiar – rozmiar, na który przełączasz grę skrótem
-              (patrz „Skróty klawiszowe”): „Cały monitor” albo własny.
+              (patrz „Skróty”): „Cały monitor” albo własny.
               Przydaje się, gdy raz grasz pod stream, a raz na całym
               ekranie. Po ponownym uruchomieniu gry wraca rozmiar główny.
 
-Te same opcje w „Domyślne ustawienia” są punktem startu dla nowych profili.
+Te same opcje w „Domyślne” (przycisk na górze panelu) są punktem startu
+dla nowych profili.
 
 
 WŁĄCZANIE I WYŁĄCZANIE PROFILU
@@ -92,7 +93,7 @@ SKRÓTY KLAWISZOWE
 Jeśli masz program od wcześniejszej wersji, Twoje dotychczasowe skróty
 zostają. Nowe ustawisz jednym kliknięciem: „Przywróć domyślne skróty”.
 
-Skróty zmienisz w panelu: „Skróty klawiszowe” → „Zmień”.
+Skróty zmienisz w panelu: przycisk „Skróty” na górze → „Zmień”.
 
 
 GRY Z ANTY-CHEATEM
@@ -101,7 +102,7 @@ Niektóre gry (np. z systemem anty-cheat) działają jako administrator
 i zwykły program nie może zmieniać ich okien – pojawi się wtedy dymek
 z informacją.
 
-1. W panelu wejdź w „Program” i zaznacz „Uruchamiaj jako administrator”.
+1. W panelu kliknij „Program” (na górze) i zaznacz „Uruchamiaj jako administrator”.
 2. Kliknij „Zapisz i zastosuj”, a potem na górze panelu
    „Uruchom ponownie jako administrator” i potwierdź okienko Windows.
 
@@ -117,8 +118,9 @@ AKTUALIZACJE
 ------------
 Program sam sprawdza, czy jest nowa wersja (przy starcie i raz na dobę).
 Gdy jest, zobaczysz dymek „Dostępna nowa wersja”. Kliknij go
-(albo prawy klik na ikonce → „Zaktualizuj do wersji…”, albo w panelu:
-„Program” → „Aktualizacje”). Program pobierze nową wersję, sprawdzi,
+(albo prawy klik na ikonce → „Zaktualizuj do wersji…”, albo w panelu
+złoty przycisk na dole „Dostępna wersja… – zaktualizuj”). Postęp
+pobierania widać na pasku. Program pobierze nową wersję, sprawdzi,
 czy plik nie jest uszkodzony, i uruchomi się ponownie.
 Twoje ustawienia i profile gier zostają.
 
