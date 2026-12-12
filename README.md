@@ -40,4 +40,4 @@ Szczegóły: [NOTICE.md](NOTICE.md) · [LICENSE.md](LICENSE.md)
 
 ---
 
-**Kashello** · [Twitch](https://www.twitch.tv/kashelloo) · [YouTube](https://www.youtube.com/@Kashello) · [Discord](https://discord.gg/YgpYQg45Mp) · [kashello.pl](https://kashello.pl)
+**Kashello** · [Twitch](https://www.twitch.tv/kashelloo) · [YouTube](https://www.youtube.com/@Kashello) · [Discord](https://discord.gg/GkQRDTfANS) · [kashello.pl](https://kashello.pl)
