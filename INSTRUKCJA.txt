@@ -1,4 +1,4 @@
-KSH Borderless 2.0.0 – instrukcja
+KSH Borderless 2.0.1 – instrukcja
 =================================
 
 KSH Borderless ustawia gry w oknie bez ramki i paska tytułu, w wybranym
@@ -72,6 +72,13 @@ Monitor, pozycja, zaciemnienie i drugi rozmiar są w „Więcej opcji gry”.
 Te same opcje w „Domyślne” (przycisk na górze panelu) są punktem startu
 dla nowych profili.
 
+
+USUWANIE PROFILU
+----------------
+Kliknij prawym przyciskiem myszy profil na liście „Moje gry”.
+Wybierz „Usuń profil”, sprawdź nazwę gry i pliku .exe, a następnie
+kliknij „Usuń”. Aby zatwierdzić zmiany, kliknij „Zapisz i zastosuj”.
+„Cofnij zmiany” przywróci wszystkie niezapisane ustawienia.
 
 WŁĄCZANIE I WYŁĄCZANIE PROFILU
 ------------------------------
