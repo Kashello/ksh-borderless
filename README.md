@@ -16,6 +16,8 @@ Wymagania: Windows 10 / 11 (64-bit). Instalacja bez uprawnień administratora.
 
 ## Funkcje
 
+W panelu Shadow wyszukasz grę po nazwie lub pliku .exe. Blokada myszy i wyświetlanie nad paskiem zadań są dostępne bezpośrednio nad wyborem rozmiaru.
+
 - 🪟 **Okno bez ramki** – na streamie nie widać paska tytułu
 - 📐 **Dowolny rozmiar i pozycja** – ręcznie albo z gotowych presetów pod stream (1080p, 720p, 1440p, pion 9:16)
 - 🖱️ **Myszka zostaje w oknie gry**
@@ -28,7 +30,7 @@ Wymagania: Windows 10 / 11 (64-bit). Instalacja bez uprawnień administratora.
 
 1. Pobierz `KSH-Borderless-Setup.exe` i zainstaluj program.
 2. Jeśli Windows pokaże ostrzeżenie: **„Więcej informacji” → „Uruchom mimo to”**.
-3. Kliknij ikonkę przy zegarze i dodaj grę przyciskiem **„+ Z okien”** (gra musi być w trybie okna).
+3. Kliknij ikonkę przy zegarze i dodaj grę przyciskiem **„+ Dodaj z okna”** (gra musi być w trybie okna).
 
 Szczegóły: [INSTRUKCJA.txt](INSTRUKCJA.txt)
 

@@ -1,4 +1,4 @@
-KSH Borderless 1.6.3 – instrukcja
+KSH Borderless 2.0.0 – instrukcja
 =================================
 
 KSH Borderless ustawia gry w oknie bez ramki i paska tytułu, w wybranym
@@ -30,8 +30,8 @@ DODANIE GRY
 -----------
 1. W grze ustaw tryb OKNA (Windowed) – nie „pełny ekran”
    i nie „okno pełnoekranowe”.
-2. Uruchom grę, a w panelu kliknij „+ Z okien” i wybierz ją z listy.
-   (Gry, której nie masz teraz włączonej, dodasz przyciskiem „+ Pusty” –
+2. Uruchom grę, a w panelu kliknij „+ Dodaj z okna” i wybierz ją z listy.
+   (Gry, której nie masz teraz włączonej, dodasz przyciskiem „Wpisz plik .exe” –
    wpisujesz wtedy nazwę jej pliku .exe.)
    Szybciej: prawy klik na ikonce przy zegarze → „Dodaj grę z otwartych
    okien” i kliknij grę na liście.
@@ -42,17 +42,21 @@ Od teraz gra ustawia się sama przy każdym uruchomieniu.
 
 USTAWIENIA GRY
 --------------
+Po lewej wyszukaj grę po nazwie lub pliku .exe. Na górze profilu
+znajdziesz opcje „Blokada myszy” i „Nad paskiem zadań”.
+Monitor, pozycja, zaciemnienie i drugi rozmiar są w „Więcej opcji gry”.
+
 • Monitor   – „Ten, na którym jest gra” albo konkretny monitor.
 • Rozmiar   – wpisz szerokość i wysokość albo kliknij gotowy preset
               (dopasowany do Twojego monitora), np. pod stream 16:9.
-• Rozmiar taki jak w grze – program nie zmienia rozmiaru okna, tylko
+• Tak jak w grze – program nie zmienia rozmiaru okna, tylko
               zdejmuje ramkę i ustawia pozycję. Rozdzielczość wybierasz
               wtedy w samej grze. Przydaje się, gdy gra sama pilnuje
               rozmiaru okna.
 • Pozycja   – Środek, Do lewej, Do prawej albo Własna (X, Y).
               Okno możesz też przeciągnąć myszką na podglądzie monitora.
 • Nad paskiem zadań Windows – gra przykrywa pasek, gdy jest aktywna.
-• Trzymaj myszkę w oknie gry – Alt+Tab zwalnia myszkę,
+• Blokada myszy – Alt+Tab zwalnia myszkę,
               powrót do gry znowu ją blokuje.
 • Zaciemnij resztę monitora – gdy gra jest aktywna, czarne tło zakrywa
               pulpit po bokach gry. Znika po Alt+Tab i wraca po powrocie
@@ -104,7 +108,7 @@ z informacją.
 
 1. W panelu kliknij „Program” (na górze) i zaznacz „Uruchamiaj jako administrator”.
 2. Kliknij „Zapisz i zastosuj”, a potem na górze panelu
-   „Uruchom ponownie jako administrator” i potwierdź okienko Windows.
+   „Restart jako admin” i potwierdź okienko Windows.
 
 
 URUCHAMIANIE RAZEM Z WINDOWS
@@ -119,7 +123,7 @@ AKTUALIZACJE
 Program sam sprawdza, czy jest nowa wersja (przy starcie i raz na dobę).
 Gdy jest, zobaczysz dymek „Dostępna nowa wersja”. Kliknij go
 (albo prawy klik na ikonce → „Zaktualizuj do wersji…”, albo w panelu
-złoty przycisk na dole „Dostępna wersja… – zaktualizuj”). Postęp
+przycisk „Aktualizacja” na górze, a następnie „Zaktualizuj do…”). Postęp
 pobierania widać na pasku. Program pobierze nową wersję, sprawdzi,
 czy plik nie jest uszkodzony, i uruchomi się ponownie.
 Twoje ustawienia i profile gier zostają.
